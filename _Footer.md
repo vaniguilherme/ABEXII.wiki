@@ -1,7 +1,11 @@
-Universidade Comunitária da Região de Chapecó – Unochapecó
-Ciência da Computação / Sistemas de Informação
-EcoTrack
-Equipe
+* Universidade Comunitária da Região de Chapecó – Unochapecó
+
+* Ciência da Computação / Sistemas de Informação
+
+* EcoTrack
+
+* Equipe
 Miguel Rosário, Guilherme Vani, Marcelo Angonesse
 
-Radamés Pereira Monica Tissiani De Toni Pereira
+* Professores
+Radamés Pereira, Monica Tissiani De Toni Pereira
