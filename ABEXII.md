@@ -106,12 +106,18 @@ Legislação e Conformidade: Deve cumprir todas as regulamentações e leis loca
 
 
 **Requisitos Funcionais:**
-]
+
 **Monitoramento de Lixo:** O sistema deve ser capaz de monitorar os níveis de lixo em contêineres em tempo real.
+
 Deve ser capaz de identificar contêineres cheios.
+
 Otimização de Rota: O sistema deve otimizar as rotas dos caminhões de coleta para minimizar o tempo e os custos. Deve considerar a capacidade dos caminhões e as prioridades de coleta
+
 Rastreamento de Veículos: Deve rastrear a localização em tempo real de cada caminhão de coleta usando GPS.
+
 Os motoristas devem ter acesso a informações de rota em tempo real.
+
 Agendamento de Coleta: Deve permitir que os cidadãos agendem a coleta de itens volumosos ou especiais através de um aplicativo.
+
 Alertas e Notificações: Deve enviar alertas aos motoristas e aos residentes quando um contêiner estiver cheio ou quando houver alterações na rota
 Gestão de Dados: Deve armazenar dados de coleta e rota para análise posterior.
