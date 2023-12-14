@@ -96,12 +96,19 @@ Ecotrack pode se referir a um sistema de rastreamento ou monitoramento voltado p
 **Requisitos Não Funcionais:**
 
 **Desempenho:** O sistema deve ser capaz de processar e analisar dados em tempo real de forma eficiente.
+
 **Escalabilidade:** Deve ser escalável para acomodar o crescimento futuro da operação de coleta de lixo.
+
 **Disponibilidade:** O sistema deve estar disponível 24/7, garantindo a continuidade do serviço.
+
 **Compatibilidade:** Deve ser compatível com uma variedade de dispositivos e sistemas operacionais.
+
 **Treinamento e Adoção:** Deve ser fácil de usar para motoristas e cidadãos, com suporte e treinamento adequados.
+
 **Sustentabilidade:** Deve contribuir para a redução das emissões de carbono, promovendo a sustentabilidade ambiental.
+
 **Resiliência:** Deve ser capaz de lidar com falhas de rede e problemas de comunicação de forma resiliente.
+
 Legislação e Conformidade: Deve cumprir todas as regulamentações e leis locais relacionadas à coleta de lixo.
 
 
